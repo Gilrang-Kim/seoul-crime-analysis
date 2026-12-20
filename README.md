@@ -23,7 +23,13 @@ R을이용한데이터분석 수업 팀 프로젝트 (2026-1)
 
 ![죄종별 발생건수](images/crime_by_type.png)
 
+![경찰서별 발생건수 상위 10](images/top10_station.png)
+
 ![죄종별 평균 검거율](images/arrest_rate.png)
+
+![경찰서별 발생·검거 건수 비교](images/arrest_line.png)
+
+![경찰서별 발생건수 vs 검거건수](images/arrest_scatter.png)
 
 ![범죄 유형 간 상관계수](images/heatmap.png)
 
